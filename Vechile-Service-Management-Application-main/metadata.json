@@ -1,0 +1,6 @@
+{
+  "name": "Vehicle Service Management",
+  "description": "Enterprise case lifecycle management for Urban Fleet Operations vehicle servicing, featuring request intake, advisor inspection & estimates, customer approval workflows, technician tracking, and automated completion notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
